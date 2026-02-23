@@ -1,0 +1,9 @@
+# Secrets - NEVER commit
+config.php
+.env
+.env.local
+*.secret
+
+# Composer
+vendor/
+composer.lock
